@@ -120,4 +120,5 @@ The biggest takeaway was understanding that building an AI application involves 
 
 **Ankit Raj**
 
+**Aditya Singh**
 
